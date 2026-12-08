@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "am-reputation: adversarially robust Bayesian blockchain reputation system for additive manufacturing supply chains"
+authors:
+  - family-names: Almaayn
+    given-names: Raddad
+license: MIT
+repository-code: "https://github.com/raddadalmaayn/am-reputation"
+preferred-citation:
+  type: conference-paper
+  title: "Adversarially Robust Blockchain Reputation System for Additive Manufacturing Supply Chains"
+  authors:
+    - family-names: Almaayn
+      given-names: Raddad
+    - family-names: Karukutla
+      given-names: Ashok
+    - family-names: Tsegaye
+      given-names: Henok B.
+    - family-names: Tshakwanda
+      given-names: Petro M.
+    - family-names: Kumar
+      given-names: Harsh
+    - family-names: Ali
+      given-names: Abid Mohammad
+    - family-names: Devetsikiotis
+      given-names: Michael
+  collection-title: "2026 IEEE 16th Annual Computing and Communication Workshop and Conference (CCWC)"
+  publisher:
+    name: IEEE
+  start: 1401
+  end: 1407
+  year: 2026
+  doi: "10.1109/CCWC67433.2026.11393842"

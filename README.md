@@ -2,6 +2,14 @@
 
 A decentralized reputation framework for additive manufacturing networks built on Hyperledger Fabric. This system combines Bayesian statistical modeling with economic incentives to create trustworthy, manipulation-resistant supplier ratings.
 
+## Paper
+
+This repository contains the implementation for:
+
+> R. Almaayn, A. Karukutla, H. B. Tsegaye, P. M. Tshakwanda, H. Kumar, A. M. Ali, and M. Devetsikiotis, "Adversarially Robust Blockchain Reputation System for Additive Manufacturing Supply Chains," in *2026 IEEE 16th Annual Computing and Communication Workshop and Conference (CCWC)*, Las Vegas, NV, USA, 2026, pp. 1401–1407. doi: [10.1109/CCWC67433.2026.11393842](https://doi.org/10.1109/CCWC67433.2026.11393842)
+
+An extended version, which combines this reputation system with the [am-provenance](https://github.com/raddadalmaayn/am-provenance) model, appears in *Electronics* 15(21), 5086 (2026), doi: [10.3390/electronics15215086](https://doi.org/10.3390/electronics15215086). Its code is in [am-unified](https://github.com/raddadalmaayn/am-unified).
+
 ## Overview
 
 Additive manufacturing increasingly relies on distributed networks of suppliers. When buyers need to select manufacturers they've never worked with, they face a trust problem: how do you know if a supplier will deliver quality parts on time?
@@ -397,3 +405,7 @@ For questions or collaboration inquiries, contact [raddadalmaayn@unm.edu] or ope
 ---
 
 **Note**: This is research software. Use in production environments requires additional security auditing, key management infrastructure, and operational considerations not covered in this implementation.
+
+## Citation and License
+
+If you use this code, please cite the paper above. GitHub's "Cite this repository" button (from `CITATION.cff`) gives the reference in APA and BibTeX. The code is released under the MIT License; see [`LICENSE`](LICENSE).
